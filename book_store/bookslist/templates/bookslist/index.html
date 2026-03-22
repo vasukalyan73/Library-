@@ -1,0 +1,64 @@
+{% extends 'bookslist/base.html' %}
+{% load static %}
+{% block css_file %}
+<style>
+h1{
+    background-color: aqua;
+}
+ul{
+height: 300px;
+width: 150px;
+}
+ul>li{
+    list-style-type: none;
+    line-height: 25px;
+    display: flex;
+    line-height: 35px;
+    border: 2px solid greenyellow;
+
+}
+ul>li>a{
+    text-decoration: none;
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+    
+}
+.a{
+   font-size: 20px;
+}
+.b{
+    color: chartreuse;
+}
+.c{
+    color: coral;
+}
+.d{
+    color: aquamarine;
+}
+.e{
+    color: rgb(254, 0, 0);
+}
+
+
+</style>
+{% endblock css_file %}
+{% block title %} all books{% endblock title %}
+
+{% block content %}
+<center><h1> welcome to bookstore</h1>
+<h1>booklist</h1>
+<ul>
+    {% for i in books %}
+    <li><a href="{% url 'bd' i.slug %}">{{i.title}}</a></li>
+    {% endfor %}
+</ul>
+</center>
+<hr>
+<center>
+<h3 class="a b"> total books is : {{total}}</h3>
+<h3 class="a c"> average of the rating is {{avg.rating__avg}}</h3>
+<h3 class="a d">Maximum of rating is {{avg.rating__max}}</h3>
+<h3 class="a e">minimum pf rating is {{avg.rating__min}}</h3>
+</center>
+{% endblock content %}

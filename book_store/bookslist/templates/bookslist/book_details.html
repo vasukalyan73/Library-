@@ -1,0 +1,13 @@
+{% extends 'bookslist/base.html' %}
+{% block title %}
+{{book1.title}}details
+{% endblock title %}
+
+{% block content %}
+<center>
+    <h1>{{book1.vpk}}</h1>
+    <h2>title: {{book1.title}} </h2>
+    <h2>rating: {{book1.rating}}</h2>
+    <p>book {{book1.title}} has a ratings of {{book1.rating}} and the author of the book is {{book1.author}}</p>
+</center>
+{% endblock content %}

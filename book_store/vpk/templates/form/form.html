@@ -1,0 +1,26 @@
+{% extends 'form/base.html' %}
+{% load static %}
+{% block title %} form details{% endblock title %}
+{% block css_file %}{% endblock css_file %}
+
+{% block content %}
+<h1> HELLO FORMAR </h1>
+<h2>welcome to my world </h2>
+<label for="">name = {{name}}</label>
+<label for="">enter your name </label>
+<input type="text" value="vasukalyan">
+<button onclick="submit()">display </button>
+<script>
+    console.log("hello world ")
+    const submit =()=>{
+    let name = document.getElementsByTagName("input")
+    name.item
+    vasu = "kalyan"
+    console.log(name);
+    console.log(vasu);
+    }
+    
+    
+
+</script>
+{% endblock content %}
